@@ -14,173 +14,6 @@
   },
   "monster": [
     {
-      "name": "Modron Cluster",
-      "isNamedCreature": true,
-      "source": "SimbolisHomebrew",
-      "page": 1,
-      "size": ["G"],
-      "type": {"type": "construct", "tags": ["kaiju", "mythic", "modron"]},
-      "alignment": ["L", "E"],
-      "ac": [{"ac": 25, "from": ["Aberrant Natural Armor"]}],
-      "hp": {"special": "300 (Chaos Threshold). See the Chaos Threshold & Vulnerable Areas trait below for additional, separate HP pools."},
-      "speed": {"walk": 50},
-      "str": 30,
-      "dex": 18,
-      "con": 30,
-      "int": 22,
-      "wis": 20,
-      "cha": 20,
-      "save": {"str": "+18", "con": "+18", "int": "+14", "wis": "+13", "cha": "+13"},
-      "skill": {"perception": "+13", "insight": "+13", "intimidation": "+13"},
-      "immune": [
-        "poison",
-        {"special": "psychic (only while its Consortium Seals are intact; see below)"}
-      ],
-      "conditionImmune": ["charmed", "exhaustion", "frightened", "grappled", "paralyzed", "petrified", "poisoned", "prone", "restrained", "stunned"],
-      "senses": ["truesight 120 ft."],
-      "passive": 23,
-      "languages": ["Modron (Binary Shriek)", "telepathy 120 ft."],
-      "cr": "30",
-      "trait": [
-        {
-          "name": "Aura of Paranoid Distortion",
-          "entries": ["Any creature within 120 feet of the Modron Cluster that attempts to cast a spell that restores hit points must first succeed on a DC 22 Charisma saving throw. On a failure, the spell fails and t[...]"]
-        },
-        {
-          "name": "Kaiju Force",
-          "entries": ["The Modron Cluster can use an action to move through any object or magical barrier as though it were difficult terrain, destroying it in the process. In addition, it deals double damage to objec[...]"]
-        },
-        {
-          "name": "Kaiju Fortitude",
-          "entries": ["The Modron Cluster is immune to any spell or effect that would alter its form or move it to another plane of existence against its will."]
-        },
-        {
-          "name": "Legendary Resistance (3/Day, +3 Additional While in Rampage)",
-          "entries": ["If the Modron Cluster fails a saving throw, it can choose to succeed instead."]
-        },
-        {
-          "name": "Crusader's Madness",
-          "entries": ["The thousands of modrons inside consider every creature a demonic abomination. The Modron Cluster has advantage on attack rolls against creatures that have dealt damage to its {@i Paranoid Hive}[...]"]
-        },
-        {
-          "name": "Chaos Threshold & Vulnerable Areas",
-          "entries": [
-            "The Modron Cluster's 300 HP Chaos Threshold and each Vulnerable Area's HP below are separate pools. Damage from an attack explicitly targeted at an area (requires a successful DC 16 check as a b...)",
-            {
-              "type": "table",
-              "caption": "Vulnerable Areas",
-              "colLabels": ["Area", "AC & HP", "Targeting & Exploitation"],
-              "colStyles": ["col-2", "col-2", "col-8"],
-              "rows": [
-                [
-                  "Mutated Ocular Complex (Easy)",
-                  "AC 22, HP 200",
-                  "Always exposed. If destroyed, the Modron Cluster loses truesight, is blinded beyond 30 feet, loses the {@i Paranoid Purge Rays} action, and can no longer use its {@i Nullification Field} r..."
-                ],
-                [
-                  "Consortium Seals (Prepared)",
-                  "AC 22, HP 150",
-                  "Takes damage exclusively from radiant or psychic sources. If destroyed, the Modron Cluster's speed is halved, it loses the {@i Seal Discharge} legendary action, and it loses its immunity t..."
-                ],
-                [
-                  "The Paranoid Hive (Hidden)",
-                  "AC 22, HP 200",
-                  "Accessible only while the Modron Cluster is in Rampage and its chest is open. Anyone starting their turn within 10 feet takes 21 ({@damage 6d6}) psychic damage. If destroyed, the Modron Cluster e..."
-                ]
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Behaviours",
-          "entries": [
-            {
-              "type": "table",
-              "caption": "Behaviours",
-              "colLabels": ["Trigger", "Effect"],
-              "colStyles": ["col-3", "col-9"],
-              "rows": [
-                [
-                  "Chaos Threshold reduced to 0",
-                  "{@b Rampage.} The Modron Cluster's chest opens, revealing the Paranoid Hive, and it unleashes a psychic shockwave: all creatures within 60 feet must make a DC 25 Intelligence saving throw,[...]"
-                ],
-                [
-                  "Three Vulnerable Areas exploited",
-                  "{@b Death Throes.} The Modron Cluster gains advantage on all melee attacks, but attack rolls against it score a critical hit on an 18-20. It can only be killed by a Finishing Blow: 150+ da..."
-                ]
-              ]
-            }
-          ]
-        }
-      ],
-      "action": [
-        {
-          "name": "Multiattack",
-          "entries": ["The Modron Cluster makes three Slam attacks. If it is in a Rampage, it can replace one Slam with a {@i Paranoid Purge Rays} attack (if the Ocular Complex is not destroyed) or with {@i False Sun [...]"]
-        },
-        {
-          "name": "Exorcism Slam",
-          "entries": ["{@atk mw} {@hit 18} to hit, reach 20 ft., one target. {@h}36 ({@damage 4d12 + 10}) force damage plus 21 ({@damage 6d6}) radiant damage."]
-        },
-        {
-          "name": "Paranoid Purge Rays",
-          "entries": [
-            "The Modron Cluster fires three magical eye rays from its stalks, choosing up to three targets within 120 feet.",
-            {
-              "type": "list",
-              "items": [
-                "{@b Repulsion Ray (rays 1-2).} DC 22 Dexterity saving throw or take 22 ({@damage 4d10}) force damage and be pushed back 30 feet.",
-                "{@b Ray of Erasure (ray 3).} DC 25 Constitution saving throw, taking 55 ({@damage 10d10}) force damage on a failed save, or half as much on a success. A creature reduced to 0 hit poin..."
-              ]
-            }
-          ]
-        },
-        {
-          "name": "False Sun Beam (Rampage Only, Recharge 5-6)",
-          "entries": ["The Modron Cluster unleashes a beam of corrupted divine light from its open chest. All creatures in a line 120 feet long and 20 feet wide must make a DC 25 Constitution saving throw. On a failed..."]
-        }
-      ],
-      "bonus": [
-        {
-          "name": "Shake Off",
-          "entries": ["Each creature mounted on the Modron Cluster must succeed on a DC 22 Strength or Dexterity saving throw (target's choice) or be thrown off, landing prone in the nearest unoccupied space."]
-        }
-      ],
-      "reaction": [
-        {
-          "name": "Nullification Field (Requires Intact Ocular Complex)",
-          "entries": ["When a creature within 120 feet casts a spell, the Modron Cluster can unleash an antimagic pulse. The spell fails and has no effect, functioning as a 9th-level {@spell counterspell}."]
-        }
-      ],
-      "legendaryHeader": ["The Modron Cluster can take 3 legendary actions, choosing from the options below. A Slam or Seal Discharge costs 1 action, while Lethal Gaze costs 2 actions and can only be used once per round. Only..."],
-      "legendary": [
-        {
-          "name": "Slam",
-          "entries": ["The Modron Cluster makes one Exorcism Slam attack."]
-        },
-        {
-          "name": "Seal Discharge",
-          "entries": ["The Modron Cluster releases a burst of corrupted arcane energy from its Consortium Seals. One creature within 30 feet must succeed on a DC 22 Wisdom saving throw or take 18 ({@damage 4d8}) psych..."]
-        },
-        {
-          "name": "Lethal Gaze",
-          "entries": ["(1/Round.) The Modron Cluster fires its {@i Ray of Erasure} at a single target. This legendary action recharges at the start of the Modron Cluster's turn. (Lost if the Ocular Complex is destroyed.)"]
-        }
-      ],
-      "legendaryGroup": {"name": "Modron Cluster", "source": "SimbolisHomebrew"},
-      "traitTags": ["Legendary Resistances"],
-      "senseTags": ["U"],
-      "actionTags": ["Multiattack"],
-      "languageTags": ["TP", "X"],
-      "miscTags": ["AOE", "MW", "RCH"],
-      "conditionInflict": ["blinded", "prone"],
-      "damageTags": ["O", "R", "F", "Y"],
-      "savingThrowForced": ["strength", "dexterity", "constitution", "intelligence", "wisdom", "charisma"],
-      "savingThrowForcedLegendary": ["wisdom", "constitution"],
-      "tokenHref": {"type": "external", "url": ""},
-      "environment": ["outlands", "rigus"]
-    },
-    {
       "name": "Pral",
       "isNamedCreature": true,
       "source": "SimbolisHomebrew",
@@ -208,12 +41,8 @@
           "entries": ["When Pral reduces a creature to 0 hit points with an attack, the creature is knocked {@condition unconscious} and is stable instead of dying."]
         },
         {
-          "name": "Human Resourcefulness (1/Day)",
-          "entries": ["When Pral fails an attack roll, an ability check, or a saving throw, he can reroll it and must use the new roll."]
-        },
-        {
-          "name": "Leader of the Band",
-          "entries": ["While Pral isn't {@condition incapacitated}, each ally within 30 feet of him that can see or hear him has advantage on saving throws against being {@condition charmed} or {@condition frightened}."]
+          "name": "Human Luck (2/Day)",
+          "entries": ["When Pral makes an attack roll, an ability check, or a saving throw, he can give himself advantage on the roll. Alternatively, when a creature makes an attack roll against him, he can impose disadvantage on that roll."]
         }
       ],
       "action": [
@@ -236,15 +65,11 @@
       ],
       "bonus": [
         {
-          "name": "On My Signal",
-          "entries": ["One ally within 60 feet that can see or hear Pral can use its reaction to either move up to half its speed without provoking opportunity attacks or make one weapon attack."]
+          "name": "On My Signal {@recharge 5}",
+          "entries": ["One ally within 60 feet that can see or hear Pral immediately either moves up to half its speed without provoking opportunity attacks or makes one weapon attack."]
         }
       ],
       "reaction": [
-        {
-          "name": "Parry",
-          "entries": ["Pral adds 2 to his AC against one melee attack that would hit him. To do so, he must see the attacker and be wielding a melee weapon."]
-        },
         {
           "name": "Graceful Exit (1/Day)",
           "entries": ["When Pral takes damage that leaves him with 20 hit points or fewer, he moves up to his speed without provoking opportunity attacks. If he ends this movement behind cover or in foliage, he can take the Hide action."]
@@ -268,7 +93,7 @@
       "int": 16,
       "wis": 12,
       "cha": 10,
-      "skill": {"investigation": "+5", "perception": "+3", "sleight of hand": "+5", "stealth": "+5"},
+      "skill": {"investigation": "+5", "perception": "+3", "stealth": "+5"},
       "senses": ["darkvision 60 ft."],
       "passive": 13,
       "languages": ["Common", "Gnomish"],
@@ -293,7 +118,7 @@
           "entries": ["{@atk rw} {@hit 5} to hit, range 80/320 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage."]
         },
         {
-          "name": "Trick Arrow {@recharge 4}",
+          "name": "Trick Arrow {@recharge 5}",
           "entries": [
             "Marga looses a special arrow at a creature or a point she can see within 80 feet, choosing one of the following effects.",
             {
@@ -306,12 +131,6 @@
             }
           ]
         }
-      ],
-      "bonus": [
-        {
-          "name": "Spring the Snare (2/Day)",
-          "entries": ["Marga triggers a hidden snare beneath one Large or smaller creature she can see within 60 feet that is standing on the ground. The target must succeed on a {@dc 13} Dexterity saving throw or be {@condition restrained} by a net. A creature can use its action to make a {@dc 12} Strength ({@skill Athletics}) check, freeing itself or another creature within its reach on a success. Dealing 5 slashing damage to the net (AC 10) also frees the creature."]
-        }
       ]
     },
     {
@@ -322,7 +141,7 @@
       "size": ["M"],
       "type": {"type": "humanoid", "tags": ["goliath"]},
       "alignment": ["N", "G"],
-      "ac": [{"ac": 13, "from": ["unarmored defense"]}],
+      "ac": [{"ac": 13, "from": ["natural armor"]}],
       "hp": {"average": 39, "formula": "6d8 + 12"},
       "speed": {"walk": 35},
       "str": 18,
@@ -331,7 +150,7 @@
       "int": 9,
       "wis": 13,
       "cha": 10,
-      "skill": {"athletics": "+6", "intimidation": "+2"},
+      "skill": {"athletics": "+6"},
       "passive": 11,
       "languages": ["Common", "Giant"],
       "cr": "1",
@@ -352,7 +171,7 @@
       "action": [
         {
           "name": "Flat of the Blade",
-          "entries": ["{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) bludgeoning damage. If the target is a Medium or smaller creature, it must succeed on a {@dc 14} Strength saving throw or be pushed 10 feet away from Gorm."]
+          "entries": ["{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}9 ({@damage 2d4 + 4}) bludgeoning damage. If the target is a Medium or smaller creature, it must succeed on a {@dc 14} Strength saving throw or be pushed 10 feet away from Gorm."]
         },
         {
           "name": "Haul Away",
@@ -363,10 +182,6 @@
         {
           "name": "Storm's Thunder (2/Day)",
           "entries": ["When Gorm takes damage from a creature within 60 feet of him, he deals 4 ({@damage 1d8}) thunder damage to that creature."]
-        },
-        {
-          "name": "Shielding Bulk",
-          "entries": ["When a creature Gorm can see attacks an ally within 5 feet of him, Gorm imposes disadvantage on the attack roll."]
         }
       ]
     },
@@ -393,16 +208,6 @@
       "passive": 10,
       "languages": ["Common", "Infernal"],
       "cr": "1/2",
-      "spellcasting": [
-        {
-          "name": "Infernal Legacy",
-          "type": "spellcasting",
-          "headerEntries": ["Azzardo casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 12}, {@hit 4} to hit with spell attacks):"],
-          "will": ["{@spell fire bolt}", "{@spell thaumaturgy}"],
-          "ability": "cha",
-          "displayAs": "action"
-        }
-      ],
       "trait": [
         {
           "name": "Brigand, Not Butcher",
@@ -411,6 +216,10 @@
         {
           "name": "Debts Are Paid",
           "entries": ["If Azzardo loses a wager he willingly made with another creature, he honors it, even against Pral's orders."]
+        },
+        {
+          "name": "Otherworldly Presence",
+          "entries": ["Azzardo can cast {@spell thaumaturgy} at will, using Charisma as the spellcasting ability. He uses it for his entrances."]
         }
       ],
       "action": [
@@ -427,12 +236,6 @@
         {
           "name": "Place Your Bets",
           "entries": ["Azzardo loudly bets on one creature he can see within 30 feet and rolls a {@dice d6}. On a 4-6, he has advantage on the next attack roll he makes against that creature before the end of his turn. On a 1-3, the next attack roll made against Azzardo before the start of his next turn has advantage."]
-        }
-      ],
-      "reaction": [
-        {
-          "name": "Stage Parry",
-          "entries": ["Azzardo adds 2 to his AC against one melee attack that would hit him. To do so, he must see the attacker and be wielding a melee weapon."]
         }
       ]
     },
@@ -467,6 +270,10 @@
         {
           "name": "Heavy Hand",
           "entries": ["Unlike the rest of the band, Hesk doesn't pull his blows. While Pral is conscious and within 60 feet of him, Hesk grudgingly knocks a creature {@condition unconscious} when he reduces it to 0 hit points. Otherwise, his attacks are lethal."]
+        },
+        {
+          "name": "Stonecunning (2/Day)",
+          "entries": ["As a bonus action while touching a stone surface, Hesk gains tremorsense with a range of 60 feet for 10 minutes."]
         }
       ],
       "action": [
@@ -483,10 +290,6 @@
         {
           "name": "Shield Bash",
           "entries": ["One creature within 5 feet of Hesk must succeed on a {@dc 13} Strength saving throw or be knocked {@condition prone}."]
-        },
-        {
-          "name": "Stonecunning (2/Day)",
-          "entries": ["While touching a stone surface, Hesk gains tremorsense with a range of 60 feet for 10 minutes."]
         }
       ]
     },
@@ -529,19 +332,13 @@
         },
         {
           "name": "Pitiful Wail {@recharge 5}",
-          "entries": ["Snik bursts into tears. Each hostile creature within 30 feet that can hear him must succeed on a {@dc 11} Wisdom saving throw or have disadvantage on attack rolls against Snik until the end of its next turn. If Gorm can hear the wail, he can use his reaction to move up to his speed toward Snik."]
+          "entries": ["Snik bursts into tears. Each hostile creature within 30 feet that can hear him must succeed on a {@dc 11} Wisdom saving throw or have disadvantage on attack rolls against Snik until the end of its next turn. If Gorm can hear the wail, he immediately moves up to his speed toward Snik."]
         }
       ],
       "bonus": [
         {
           "name": "Nimble Escape",
           "entries": ["Snik takes the Disengage or Hide action."]
-        }
-      ],
-      "reaction": [
-        {
-          "name": "Duck Under the Cloak",
-          "entries": ["When a melee attack misses Snik, he moves up to half his speed without provoking opportunity attacks."]
         }
       ]
     },
@@ -567,17 +364,6 @@
       "passive": 16,
       "languages": ["Common", "Elvish"],
       "cr": "1/2",
-      "spellcasting": [
-        {
-          "name": "Wood Elf Lineage",
-          "type": "spellcasting",
-          "headerEntries": ["Faelar casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability. He uses {@spell druidcraft} to imitate the birdcalls that warn the band:"],
-          "will": ["{@spell druidcraft}"],
-          "daily": {"1": ["{@spell longstrider}"]},
-          "ability": "wis",
-          "displayAs": "action"
-        }
-      ],
       "trait": [
         {
           "name": "Birchbark Cloak",
@@ -590,6 +376,10 @@
         {
           "name": "Fey Ancestry",
           "entries": ["Faelar has advantage on saving throws he makes to avoid or end the {@condition charmed} condition on himself."]
+        },
+        {
+          "name": "Wood Elf Lineage",
+          "entries": ["Faelar can cast {@spell druidcraft} at will, using Wisdom as the spellcasting ability. He uses it to imitate the birdcalls that warn the band."]
         }
       ],
       "action": [
@@ -642,23 +432,11 @@
       "cr": "1/8",
       "trait": [
         {
-          "name": "Brave",
-          "entries": ["Nedda has advantage on saving throws she makes to avoid or end the {@condition frightened} condition on herself."]
-        },
-        {
           "name": "Clean Face",
           "entries": ["Until Nedda is caught in the act, Wisdom ({@skill Insight}) checks made to see through her lies about her ties to the band have disadvantage."]
         },
         {
-          "name": "Forger",
-          "entries": ["With 10 minutes of work and her writing kit, Nedda can produce a convincing copy of a document or signature she has seen. Spotting the forgery requires a successful {@dc 15} Intelligence ({@skill Investigation}) check."]
-        },
-        {
-          "name": "Halfling Nimbleness",
-          "entries": ["Nedda can move through the space of any creature that is a size larger than her, but she can't stop in the same space."]
-        },
-        {
-          "name": "Luck",
+          "name": "Halfling Luck",
           "entries": ["When Nedda rolls a 1 on the d20 for an attack roll, an ability check, or a saving throw, she can reroll the die and must use the new roll."]
         },
         {
@@ -673,13 +451,7 @@
         },
         {
           "name": "Scatter the Papers (1/Day)",
-          "entries": ["Nedda flings an armful of parchment into the air. Each creature within 10 feet of her must succeed on a {@dc 12} Wisdom saving throw or be unable to take reactions until the start of Nedda's next turn. She then moves up to her speed."]
-        }
-      ],
-      "bonus": [
-        {
-          "name": "Always in a Hurry",
-          "entries": ["Nedda takes the Dash or Disengage action."]
+          "entries": ["Nedda flings an armful of parchment into the air. Each creature within 10 feet of her must succeed on a {@dc 12} Wisdom saving throw or be unable to take reactions until the start of Nedda's next turn. She then moves up to twice her speed."]
         }
       ]
     }
