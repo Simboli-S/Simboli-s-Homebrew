@@ -5,12 +5,16 @@
         "json": "SimbolisHomebrew",
         "abbreviation": "SHS",
         "full": "Simboli's Homebrews",
+        "url": "https://github.com/TheGiddyLimit/homebrew",
         "version": "1.0",
         "authors": ["Simboli"],
         "convertedBy": ["Simboli"],
         "color": "e1b504"
       }
-    ]
+    ],
+    "edition": "classic",
+    "dateAdded": 1795737600,
+    "dateLastModified": 1795737600
   },
   "monster": [
     {
