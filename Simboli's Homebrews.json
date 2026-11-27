@@ -592,6 +592,7 @@
       "int": 13,
       "wis": 16,
       "cha": 20,
+      "save": {"con": "+9", "wis": "+8"},
       "skill": {"deception": "+10", "insight": "+8", "perception": "+8", "persuasion": "+10"},
       "senses": ["Truesight 60 ft."],
       "passive": 18,
@@ -603,7 +604,7 @@
         }
       ],
       "conditionImmune": ["charmed", "frightened"],
-      "languages": ["Common", "Infernal", "Primordial (Ignan)", "telepathy 120 ft."],
+      "languages": ["Common", "Infernal", "telepathy 120 ft."],
       "cr": {"cr": "14", "xpLair": 13000},
       "legendaryGroup": {"name": "Il Mercante", "source": "SimbolisHomebrew"},
       "spellcasting": [
@@ -616,17 +617,22 @@
             "{@spell Detect Thoughts|XPHB}",
             "{@spell Disguise Self|XPHB}",
             "{@spell Mage Hand|XPHB}",
-            "{@spell Minor Illusion|XPHB}"
+            "{@spell Minor Illusion|XPHB}",
+            "{@spell Uncertain Footing|AU}"
           ],
           "daily": {
             "2e": [
+              "{@spell Dispel Magic|XPHB}",
+              "{@spell Distorted Distance|AU}",
               "{@spell Fireball|XPHB} (level 3 version)",
               "{@spell Invisibility|XPHB}",
               "{@spell Major Image|XPHB}",
               "{@spell Suggestion|XPHB}"
             ],
             "1e": [
+              "{@spell Entrancing Mirrors|AU}",
               "{@spell Fly|XPHB}",
+              "{@spell Inflict Doubt|AU}",
               "{@spell Mislead|XPHB}",
               "{@spell Plane Shift|XPHB}",
               "{@spell Wall of Fire|XPHB}"
@@ -647,7 +653,7 @@
         },
         {
           "name": "Ledger of Debts",
-          "entries": ["The Merchant always knows the direction to each warlock bound to it by a pact and whether that warlock is unharmed, wounded, or dying. It can communicate telepathically with any of them at any distance, provided they are on the same plane of existence. Whenever it does so, it can appear to the warlock as a noble efreeti."]
+          "entries": ["The Merchant always knows the direction to each warlock bound to it by a pact and whether that warlock is unharmed, wounded, or dying. It can communicate telepathically with any of them at any distance, provided they are on the same plane of existence."]
         },
         {
           "name": "No Contract Binds Me",
@@ -661,7 +667,7 @@
       "action": [
         {
           "name": "Multiattack",
-          "entries": ["The Merchant makes three attacks, using Cursed Touch or Debt Flame in any combination. It can replace one attack with a use of Spellcasting."]
+          "entries": ["The Merchant makes three attacks, using Cursed Touch or Debt Flame in any combination. It can replace one attack with a use of Spellcasting, but not to cast a 1/Day spell."]
         },
         {
           "name": "Cursed Touch",
@@ -676,27 +682,24 @@
           "entries": ["A vision of the Merchant's court (fawning servants, roaring flames, and wailing debtors) floods the minds of its foes. {@actSave wis} {@dc 18}, each enemy in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the Merchant or from one of its illusory duplicates. {@actSaveFail} 28 ({@damage 8d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} and {@condition Incapacitated|XPHB} conditions until the start of the Merchant's next turn."]
         }
       ],
-      "reaction": [
-        {
-          "name": "It Was Only a Reflection (2/Day)",
-          "entries": ["{@actTrigger} The Merchant is hit by an attack roll it can see. {@actResponse} The attack strikes an illusory double instead. The Merchant takes no damage from it and teleports up to 15 feet to an unoccupied space it can see."]
-        }
-      ],
-      "legendaryActions": 3,
-      "legendaryActionsLair": 4,
-      "legendaryHeader": ["{@i Legendary Action Uses: 3 (4 in Lair).} Immediately after another creature's turn, the Merchant can expend a use to take one of the following actions. The Merchant regains all expended uses at the start of each of its turns."],
-      "legendary": [
+      "bonus": [
         {
           "name": "Mirage Step",
           "entries": ["The Merchant teleports up to 30 feet to an unoccupied space it can see, leaving an illusory image of itself in the space it left. The image vanishes at the start of the Merchant's next turn. The next attack roll made against the Merchant before then has {@variantrule Disadvantage|XPHB}."]
         },
         {
-          "name": "Debt Flame",
-          "entries": ["The Merchant makes one Debt Flame attack."]
+          "name": "Collect {@recharge 5}",
+          "entries": ["One creature cursed by the Merchant within 120 feet of it must choose one: it takes 18 ({@damage 4d8}) Fire damage, or the Merchant regains 18 Hit Points."]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Protective Magic (3/Day)",
+          "entries": ["The Merchant casts {@spell Counterspell|XPHB} or {@spell Shield|XPHB} in response to that spell's trigger, using the same spellcasting ability as Spellcasting."]
         },
         {
-          "name": "Collect (Costs 2 Uses)",
-          "entries": ["One creature cursed by the Merchant within 120 feet of it must choose one: it takes 18 ({@damage 4d8}) Fire damage, or the Merchant regains 18 Hit Points."]
+          "name": "It Was Only a Reflection (2/Day)",
+          "entries": ["{@actTrigger} The Merchant is hit by an attack roll it can see. {@actResponse} The attack strikes an illusory double instead. The Merchant takes no damage from it and teleports up to 15 feet to an unoccupied space it can see."]
         }
       ],
       "variant": [
