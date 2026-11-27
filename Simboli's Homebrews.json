@@ -409,7 +409,7 @@
         }
       ]
     },
-       {
+    {
       "name": "Nedda",
       "isNamedCreature": true,
       "source": "SimbolisHomebrew",
@@ -530,7 +530,7 @@
       "source": "SimbolisHomebrew",
       "page": 11,
       "size": ["M"],
-      "type": {"type": "humanoid"},
+      "type": "humanoid",
       "alignment": ["N", "E"],
       "ac": [{"ac": 15, "from": ["Unarmored Defense"]}],
       "hp": {"average": 52, "formula": "8d8 + 16"},
