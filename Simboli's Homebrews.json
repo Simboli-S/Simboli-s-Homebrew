@@ -14,7 +14,7 @@
     ],
     "edition": "classic",
     "dateAdded": 1795737600,
-    "dateLastModified": 1795737600
+    "dateLastModified": 1795824000
   },
   "monster": [
     {
@@ -570,6 +570,180 @@
         {
           "name": "Deflect Attacks",
           "entries": ["{@i Trigger:} The monk is hit by an attack roll. {@i Response:} The damage the monk takes from the attack is reduced by {@dice 1d10 + 5}."]
+        }
+      ]
+    },
+    {
+      "name": "Il Mercante",
+      "alias": ["The Merchant"],
+      "isNamedCreature": true,
+      "source": "SimbolisHomebrew",
+      "page": 12,
+      "size": ["M"],
+      "type": "fiend",
+      "alignment": ["L", "E"],
+      "ac": [17],
+      "hp": {"average": 221, "formula": "26d8 + 104"},
+      "speed": {"walk": 40},
+      "initiative": {"proficiency": 1},
+      "str": 14,
+      "dex": 17,
+      "con": 18,
+      "int": 13,
+      "wis": 16,
+      "cha": 20,
+      "skill": {"deception": "+10", "insight": "+8", "perception": "+8", "persuasion": "+10"},
+      "senses": ["Truesight 60 ft."],
+      "passive": 18,
+      "vulnerable": [
+        {
+          "vulnerable": ["piercing"],
+          "note": "damage from weapons wielded by creatures under the effect of a {@spell Bless|XPHB} spell",
+          "cond": true
+        }
+      ],
+      "conditionImmune": ["charmed", "frightened"],
+      "languages": ["Common", "Infernal", "Primordial (Ignan)", "telepathy 120 ft."],
+      "cr": {"cr": "14", "xpLair": 13000},
+      "legendaryGroup": {"name": "Il Mercante", "source": "SimbolisHomebrew"},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": ["The Merchant casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save {@dc 18}, {@hit 10} to hit with spell attacks):"],
+          "will": [
+            "{@spell Detect Magic|XPHB}",
+            "{@spell Detect Thoughts|XPHB}",
+            "{@spell Disguise Self|XPHB}",
+            "{@spell Mage Hand|XPHB}",
+            "{@spell Minor Illusion|XPHB}"
+          ],
+          "daily": {
+            "2e": [
+              "{@spell Fireball|XPHB} (level 3 version)",
+              "{@spell Invisibility|XPHB}",
+              "{@spell Major Image|XPHB}",
+              "{@spell Suggestion|XPHB}"
+            ],
+            "1e": [
+              "{@spell Fly|XPHB}",
+              "{@spell Mislead|XPHB}",
+              "{@spell Plane Shift|XPHB}",
+              "{@spell Wall of Fire|XPHB}"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "trait": [
+        {
+          "name": "Greater Magic Resistance",
+          "entries": ["The Merchant automatically succeeds on saving throws against spells and other magical effects, and the attack rolls of spells automatically miss it. Without the Merchant's permission, no spell can observe the Merchant remotely or detect its thoughts, creature type, or alignment."]
+        },
+        {
+          "name": "Fiendish Restoration",
+          "entries": ["If the Merchant dies outside the Nine Hells, its body turns to ichor, and it gains a new body instantly, reviving with all its {@variantrule Hit Points|XPHB} somewhere in the Nine Hells."]
+        },
+        {
+          "name": "Ledger of Debts",
+          "entries": ["The Merchant always knows the direction to each warlock bound to it by a pact and whether that warlock is unharmed, wounded, or dying. It can communicate telepathically with any of them at any distance, provided they are on the same plane of existence. Whenever it does so, it can appear to the warlock as a noble efreeti."]
+        },
+        {
+          "name": "No Contract Binds Me",
+          "entries": ["At the end of each of its turns, the Merchant can end one condition affecting it."]
+        },
+        {
+          "name": "The Mask Falls",
+          "entries": ["The first time the Merchant is reduced to 110 Hit Points or fewer, any illusion disguising it ends, revealing its true form. It then ends all conditions affecting it, and Court of Mirages recharges."]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": ["The Merchant makes three attacks, using Cursed Touch or Debt Flame in any combination. It can replace one attack with a use of Spellcasting."]
+        },
+        {
+          "name": "Cursed Touch",
+          "entries": ["{@atkr m} {@hit 10}, reach 5 ft. {@h}12 ({@damage 2d6 + 5}) Slashing damage plus 19 ({@damage 3d12}) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target gains no benefit from finishing a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}. The curse lasts until the target settles its debt with the Merchant (a favor, an object, or a secret of the Merchant's choosing) or until it is removed by a {@spell Remove Curse|XPHB} spell or similar magic."]
+        },
+        {
+          "name": "Debt Flame",
+          "entries": ["{@atkr r} {@hit 10}, range 120 ft. {@h}27 ({@damage 4d10 + 5}) Fire damage. If the target is cursed by the Merchant, it can't regain Hit Points until the start of the Merchant's next turn."]
+        },
+        {
+          "name": "Court of Mirages {@recharge 5}",
+          "entries": ["A vision of the Merchant's court (fawning servants, roaring flames, and wailing debtors) floods the minds of its foes. {@actSave wis} {@dc 18}, each enemy in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the Merchant or from one of its illusory duplicates. {@actSaveFail} 28 ({@damage 8d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} and {@condition Incapacitated|XPHB} conditions until the start of the Merchant's next turn."]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "It Was Only a Reflection (2/Day)",
+          "entries": ["{@actTrigger} The Merchant is hit by an attack roll it can see. {@actResponse} The attack strikes an illusory double instead. The Merchant takes no damage from it and teleports up to 15 feet to an unoccupied space it can see."]
+        }
+      ],
+      "legendaryActions": 3,
+      "legendaryActionsLair": 4,
+      "legendaryHeader": ["{@i Legendary Action Uses: 3 (4 in Lair).} Immediately after another creature's turn, the Merchant can expend a use to take one of the following actions. The Merchant regains all expended uses at the start of each of its turns."],
+      "legendary": [
+        {
+          "name": "Mirage Step",
+          "entries": ["The Merchant teleports up to 30 feet to an unoccupied space it can see, leaving an illusory image of itself in the space it left. The image vanishes at the start of the Merchant's next turn. The next attack roll made against the Merchant before then has {@variantrule Disadvantage|XPHB}."]
+        },
+        {
+          "name": "Debt Flame",
+          "entries": ["The Merchant makes one Debt Flame attack."]
+        },
+        {
+          "name": "Collect (Costs 2 Uses)",
+          "entries": ["One creature cursed by the Merchant within 120 feet of it must choose one: it takes 18 ({@damage 4d8}) Fire damage, or the Merchant regains 18 Hit Points."]
+        }
+      ],
+      "variant": [
+        {
+          "type": "inset",
+          "name": "Villain Actions",
+          "entries": [
+            "The Merchant has three villain actions. Immediately after the end of any creature's turn, it can take one of them, using no more than one per round. It must use them in the order listed, and each can be used only once per encounter.",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Action 1: Welcome to My Bazaar.",
+                  "entries": ["The Merchant teleports up to 60 feet to an unoccupied space it can see and creates three illusory duplicates of itself in unoccupied spaces within 60 feet of it. Each duplicate has AC 17 and 1 Hit Point, and creatures with Truesight see them for what they are. At the end of each of the Merchant's turns, it can move each duplicate up to 30 feet. When the Merchant makes a Debt Flame attack or uses Court of Mirages, it can do so from a duplicate's space instead of its own. The duplicates last until destroyed or until the end of the encounter."]
+                },
+                {
+                  "type": "item",
+                  "name": "Action 2: The Auction.",
+                  "entries": ["The Merchant names its price. Each enemy within 60 feet of it that can see or hear it must choose one: it becomes cursed as if hit by Cursed Touch, or it takes 27 ({@damage 6d8}) Fire damage. A creature already cursed by the Merchant must take the damage."]
+                },
+                {
+                  "type": "item",
+                  "name": "Action 3: Liquidation.",
+                  "entries": ["The illusory bazaar around the Merchant becomes real fire. {@actSave dex} {@dc 18}, each other creature in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the Merchant. {@actSaveFail} 45 ({@damage 10d8}) Fire damage. {@actSaveSuccess} Half damage. The Merchant then teleports up to 60 feet to an unoccupied space it can see and has the {@condition Invisible|XPHB} condition until it makes an attack roll, deals damage, or casts a spell, or until the end of its next turn."]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legendaryGroup": [
+    {
+      "name": "Il Mercante",
+      "source": "SimbolisHomebrew",
+      "lairActions": [
+        "The Merchant's lair is the Bazaar of Debts, a palace-market in Calimport where half the wares and corridors are illusions. On initiative count 20 (losing initiative ties), the Merchant can take one lair action to cause one of the following effects; it can't use the same effect two rounds in a row:",
+        {
+          "type": "list",
+          "items": [
+            "{@b Silks and Mirrors.} Illusory veils fill a 20-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} centered on a point the Merchant can see within 120 feet of it. The area is {@variantrule Heavily Obscured|XPHB} for creatures without Truesight until initiative count 20 on the next round.",
+            "{@b The Braziers Answer.} Each creature within 5 feet of a brazier in the lair must succeed on a {@dc 18} Dexterity saving throw or take 10 ({@damage 3d6}) Fire damage.",
+            "{@b The Book of Accounts.} Each creature in the lair that is cursed by the Merchant takes 7 ({@damage 2d6}) Psychic damage, and the Merchant regains Hit Points equal to the total damage dealt."
+          ]
         }
       ]
     }
